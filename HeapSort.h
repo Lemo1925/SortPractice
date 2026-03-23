@@ -2,8 +2,8 @@
 #include "ISort.h"
 
 /// <summary>
-/// ¶ÑÅÅÐò
-/// Ê±¼ä¸´ÔÓ¶È£ºO(n log n) ¿Õ¼ä¸´ÔÓ¶È£ºO(1)
+/// 堆排序
+/// 时间复杂度：O(n log n) 空间复杂度：O(1)
 /// </summary>
 class HeapSort : public ISort<int>
 {
